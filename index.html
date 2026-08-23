@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="view-transition" content="same-origin" charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Projeto Zero</title>
+</head>
+<header>
+    <nav class="menu-header">
+            <li class="nav-list">
+                <a href="./index.html"><ul>Home</ul></a>
+               <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
+               <a href="./Galeria.html"><ul>Galeria</ul></a> 
+               <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
+               <a href="./Contatos.html"><ul>Contatos</ul></a>
+            </li>
+            <div class="mobile-menu-icon">
+                <button id="mybutton" onclick="menuShow()">
+                    <i id="abre" class="fa-solid fa-bars"></i>
+                    <i id="fecha" class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="mobile-menu">
+                  <li class="nav-list">
+                        <a href="./index.html"><ul>Home</ul></a>
+                        <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
+                        <a href="./Galeria.html"><ul>Galeria</ul></a> 
+                        <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
+                        <a href="./Contatos.html"><ul>Contatos</ul></a>
+                  </li> 
+            </div>
+        </nav> 
+</header>
+        <script src="./home.js"></script>
+<body>
+    <div class="main"> 
+        <span class="titulo-principal">PROJETO ZERO</span>  
+        <video id="background-video" autoplay loop muted poster="./assets/background main.mp4" >
+            <source src="./assets/background main.mp4" type="video/mp4">  
+        </video>
+    </div>
+    <div class="colunas">
+        <div class="col"><span class="texto-colunas">Iniciativa que seleciona jovens que ingressaram no ensino médio
+            adquirirem uma certificação técnica ao término de sua formação escolar.</span></div>
+        <div class="col"><span class="texto-colunas">Direcionado para o desenvolvimento front-end, back-end 
+            e full stack que se configura na junção dos 2 desenvolvimentos. 
+        </span></div>
+        <div class="col"><span class="texto-colunas">Possibilitando ao aluno depois de adquirir o conhecimento 
+            ter uma infinidade de áreas para atuar. Exemplo: Desenvolvimento de softwares , jogos eletrônicos , sites.
+        </span></div>
+        <div class="col"><span class="texto-colunas">Direcionamento para vagas de estágio mediante avaliação técnica e pré-seleção 
+            através das empresas mantenedoras do projeto.
+        </span></div>
+        <div class="col"><span class="texto-colunas">Curso totalmente gratuíto visando a formação de profissionais da área
+            de desenvolvimento possibilitando ingresso no mercado de trabalho.Interessados fazer o preenchimento do formulário.
+        </span></div>
+    </div>
+    <footer class="footer-menu">DESENVOLVIDO POR EVERTON JAUER BARLETTE</footer>
+</body>
+</html>
