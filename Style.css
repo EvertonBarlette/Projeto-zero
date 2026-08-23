@@ -13,6 +13,15 @@
   object-fit: fill;
 }
 
+video::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  opacity: 0;
+}
+video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  opacity: 0;
+}
+
 .menu-header{
     top: 0;
     position: fixed;
