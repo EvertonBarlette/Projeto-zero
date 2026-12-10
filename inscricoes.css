@@ -1,19 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap');
 
-*{
-    margin: 0%;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#background-video{
-  position:absolute;
-  z-index: -1; 
-  height:500px;
-  width: 100%;
-  object-fit: fill;
+body {
+    background-color: #000000;
+    height: 845px;
 }
 
-.menu-header{
+.menu-header {
     top: 0;
     position: fixed;
     width: 100%;
@@ -22,7 +21,7 @@
     background-color: black;
 }
 
-.nav-list{
+.nav-list {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -31,20 +30,24 @@
     font-family: "Sixtyfour Convergence", sans-serif;
 }
 
-a:hover{
+a:hover {
     color: white;
     cursor: pointer;
 }
 
-.titulo-principal{
-    font-family: 'Press Start 2p' ,sans-serif;
+a {
+    text-decoration: none;
+}
+
+.titulo-principal {
+    font-family: 'Press Start 2p', sans-serif;
     font-size: 100px;
     color: white;
 }
 
-.main{
+.main {
 
-    display:flex;
+    display: flex;
     text-align: center;
     justify-content: center;
     align-items: center;
@@ -53,84 +56,84 @@ a:hover{
     margin-top: 100px;
 }
 
-.footer-menu{
+.footer-menu {
     align-items: center;
     text-align: center;
-    padding: 20px;
     font-family: "Sixtyfour Convergence", sans-serif;
     background-color: black;
     color: white;
-    width: 100%;
-    height: 100px;
+    width: 100vw;
+    height: 55px;
     position: fixed;
     bottom: 0;
 }
 
-.form-cont{
+
+.form-cont {
     display: flex;
     padding: 5px;
     width: 100%;
-    height:726px;
+    height: 726px;
     background-color: black;
-    font-family: 'Press Start 2p' ,sans-serif;
+    font-family: 'Press Start 2p', sans-serif;
     color: white;
     margin-top: 100px;
     align-items: center;
-    justify-content:space-around;
+    justify-content: space-around;
 }
 
-.form-info{
-    
+.form-info {
+
     display: flex;
     height: 637px;
     width: 559px;
     background-color: rgba(20, 20, 20, 0.719);
     box-shadow: 0 0 10px 3px rgb(205 205 205);
     border-radius: 7px;
-    justify-content:center;
+    justify-content: center;
 }
 
-form{
+form {
     display: grid;
-    margin-top:100px;
+    margin-top: 100px;
     justify-items: center;
 }
 
-#nome{
+#nome {
     margin-left: 64px;
 }
 
-#e-mail{
+#e-mail {
     margin-left: 32px;
 }
 
-#l-nasc{
+#l-nasc {
     margin-right: 32px;
 }
 
-#nasc{
+#nasc {
     margin-left: 160px;
 }
 
-#l-cidade{
+#l-cidade {
     margin-left: 5px;
 }
 
-#cidade{
+#cidade {
     margin-left: 30px;
 }
 
-#l-uf{
+#l-uf {
     margin-left: 5px;
 }
 
-#uf{
+#uf {
     margin-left: 93px;
 }
 
-.button-form{
+.button-form {
     font-family: "Sixtyfour Convergence", sans-serif;
-    background-color: rgba(20, 20, 20, 0.719) ;
+    background-color: rgba(20, 20, 20, 0.719);
     font-size: 1rem;
     box-shadow: 0 0 10px 3px rgb(205 205 205);
     border-radius: 15px;
@@ -138,95 +141,143 @@ form{
     height: 42px;
 }
 
-.cont-cad{
+.cont-cad {
     display: flex;
     height: 637px;
     width: 559px;
     background-color: rgba(20, 20, 20, 0.719);
     box-shadow: 0 0 10px 3px rgb(205 205 205);
     border-radius: 7px;
-    justify-content:center;
+    justify-content: center;
 }
 
-#cadastro{
+#cadastro {
     padding: 20px;
-    display:flex;
+    display: flex;
     font-size: 14px;
     margin-top: 85px;
 }
 
-  .mobile-menu{
-        display: none;
-    }
-
-    .mobile-menu-icon{
-        display: none;
-    }
-
-@media screen and (max-width: 1440px){
-   .form-cont{
-    margin-top:55px;
-   }
+.mobile-menu {
+    display: none;
 }
 
-@media screen and (max-width: 1024px){
-    .form-info{
-        width: 936px;
+.mobile-menu-icon {
+    display: none;
+}
+
+@media screen and (max-width: 1280px) {
+    .form-info {
+        height: 580px;
+    }
+
+    .cont-cad {
+        height: 580px;
+    }
+
+    .form-cont {
+        height: auto;
+    }
+
+    body {
+        height: 100%;
+    }
+
+}
+
+@media screen and (max-width:1032px) {
+
+    .nav-list {
+        justify-content: space-around;
+    }
+
+    .form-info {
+        width: 800px;
         height: 604px;
         margin-top: 30px;
     }
 
+    form {
+        margin-top: 45px;
+        font-size: 25px;
+    }
+
     .cont-cad {
-        width: 936px;
-        height: 604px;
-        margin-top: 50px;
+        width: 800px;
+        height: 550px;
     }
 
-    .form-cont{
-        margin-top: 50px;
+    #cadastro {
+        font-size: 20px;
+    }
+
+    .form-cont {
         display: grid;
-        height: 1345px;
+        row-gap: 40px;
+        height: 1300px;
     }
 
-    .menu-header{
+    .menu-header {
         height: 56px;
     }
 
-    body{
-        height: 1500px;
+    body {
+        height: 1369px;
         background-color: black;
     }
 
-    .nav-list {
-        justify-content: end;
-    }
 }
 
-@media screen and (max-width: 787px){
-    
-    .form-cont{
+@media screen and (max-width: 960px) {
+
+    body {
+        height: 100%;
+    }
+
+    .form-cont {
+        height: 100%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        height: 140vh;
+    }
+
+    .form-cont {
         place-items: center;
+        height: 100vh;
     }
 
-    .form-info{
-        width: 750px;
+    .form-info {
+        width: 650px;
     }
 
-    .cont-cad{
-        width: 750px;
-    } 
-    
-     .menu-header{
-      width:100%;
-      height: 50px;
-      text-align: center;
+    form {
+        font-size: 18px;
     }
 
-    .nav-list{
+    .cont-cad {
+        width: 650px;
+    }
+
+    #cadastro {
+        font-size: 18px;
+    }
+
+    .menu-header {
+        width: 100%;
+        height: 50px;
+        text-align: center;
+    }
+
+    .nav-list {
         display: none;
     }
 
-    .mobile-menu-icon{
+    .mobile-menu-icon {
         display: block;
         width: 100%;
         text-align: center;
@@ -244,109 +295,135 @@ form{
         cursor: pointer;
     }
 
-    .mobile-menu ul{
+    .mobile-menu ul {
         display: block;
         flex-direction: column;
         text-align: center;
         padding-bottom: 1rem;
     }
 
-    .mobile-menu nav-list{
+    .mobile-menu nav-list {
         display: block;
-        padding-top: 1.2rem ;
+        padding-top: 1.2rem;
     }
-    
-    .mobile-menu .login-button{
+
+    .mobile-menu .login-button {
         display: block;
         padding: 1rem 2rem;
     }
 
-    .mobile-menu .login-button button{
+    .mobile-menu .login-button button {
         width: 100%;
     }
-    
-    .open{
-        background-color: black;
+
+    .open {
+        height: 215px;
         display: block;
-        .nav-list{
-            display:block;
-            height: 210px;
-            padding-top: 144px;
+
+        .nav-list {
+            display: block;
+            padding-top: 50px;
+            font-size: 18px;
+            background-color: #000000;
         }
     }
 
-    #fecha{
+
+    #fecha {
         display: none;
     }
+
+
 }
 
-@media screen and (max-width: 768px){
-    .form-info{
-        width: 715px;
+
+
+@media screen and (max-width:440px) {
+    .form-info {
+        width: 400px;
     }
 
-    .cont-cad{
-        width: 715px;
+    .cont-cad {
+        width: 400px;
     }
 
-    .nav-list{
-        font-size: 15px;
-    }
-}
-
-@media screen and (max-width: 600px){
-    .form-info{
-        width: 500px;
+    form {
+        font-size: 14px;
     }
 
-    .cont-cad{
-        width: 500px;
+    #cadastro {
+        font-size: 14px;
     }
 }
 
-@media screen and (max-width: 414px){
-    .form-info{
-        width: 380px;
+@media screen and (max-width:427px) {
+    body {
+        height: 150vh;
     }
 
-    .cont-cad{
-        width: 380px;
+    #abre {
+        font-size: 30px;
+    }
+
+    #fecha {
+        font-size: 30px;
+    }
+
+    .open {
+        .nav-list a {
+            font-size: 14px;
+        }
+    }
+}
+
+@media screen and (max-width:412px) {
+    .form-info {
+        width: 360px;
+    }
+
+    form {
+        font-size: 12px;
+    }
+
+    .cont-cad {
+        width: 360px;
+    }
+
+    #cadastro {
+        font-size: 12px;
+    }
+
+}
+
+@media screen and (max-width:375px) {
+    .form-info {
+        width: 330px;
+    }
+
+    .cont-cad {
+        width: 330px;
+    }
+
+    body {
+        height: 200vh;
+    }
+
+    .button-form{
+        font-size: 12px;
     }
 
     .footer-menu{
-        width: auto;
-    }
-
-    #cadastro{
-        line-height: 1.4;
-    }
-}
-
-@media screen and (max-width: 375px){
-    .form-info{
-        width: 350px;
-    }
-
-    .cont-cad{
-        width: 350px;
-    }
-
-    #cadastro{
         font-size: 12px;
     }
-} 
 
-@media screen and (max-width: 360px){
-    .form-info{
-        width: 340px;
+}
 
-    .cont-cad{
-        width: 340px;
+@media screen and (max-width:360px) {
+    body{
+        height: 170vh;
     }
-}  
-
 }
 
 @view-transition {
-  navigation: auto;
+    navigation: auto;
 }

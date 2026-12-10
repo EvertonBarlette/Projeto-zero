@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta name="view-transition" content="same-origin" charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,54 +10,78 @@
 </head>
 <header>
     <nav class="menu-header">
+        <li class="nav-list">
+            <a href="./index.html">
+                <ul>Home</ul>
+            </a>
+            <a href="./Conteudo.html">
+                <ul>Conteúdo Do Curso </ul>
+            </a>
+            <a href="./Galeria.html">
+                <ul>Galeria</ul>
+            </a>
+            <a href="./Inscricoes.html">
+                <ul>Inscrições</ul>
+            </a>
+            <a href="./Contatos.html">
+                <ul>Contatos</ul>
+            </a>
+        </li>
+        <div class="mobile-menu-icon">
+            <button id="mybutton" onclick="menuShow()">
+                <i id="abre" class="fa-solid fa-bars"></i>
+                <i id="fecha" class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="mobile-menu">
             <li class="nav-list">
-                <a href="./index.html"><ul>Home</ul></a>
-               <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
-               <a href="./Galeria.html"><ul>Galeria</ul></a> 
-               <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
-               <a href="./Contatos.html"><ul>Contatos</ul></a>
+                <a href="./index.html">
+                    <ul>Home</ul>
+                </a>
+                <a href="./Conteudo.html">
+                    <ul>Conteúdo Do Curso </ul>
+                </a>
+                <a href="./Galeria.html">
+                    <ul>Galeria</ul>
+                </a>
+                <a href="./Inscricoes.html">
+                    <ul>Inscrições</ul>
+                </a>
+                <a href="./Contatos.html">
+                    <ul>Contatos</ul>
+                </a>
             </li>
-            <div class="mobile-menu-icon">
-                <button id="mybutton" onclick="menuShow()">
-                    <i id="abre" class="fa-solid fa-bars"></i>
-                    <i id="fecha" class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <div class="mobile-menu">
-                  <li class="nav-list">
-                        <a href="./index.html"><ul>Home</ul></a>
-                        <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
-                        <a href="./Galeria.html"><ul>Galeria</ul></a> 
-                        <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
-                        <a href="./Contatos.html"><ul>Contatos</ul></a>
-                  </li> 
-            </div>
-        </nav> 
+        </div>
+    </nav>
 </header>
-        <script src="./home.js"></script>
+<script src="./home.js"></script>
+
 <body>
-    <div class="main"> 
-        <span class="titulo-principal">PROJETO ZERO</span>  
+    <div class="main">
+        <span class="titulo-principal">PROJETO ZERO</span>
         <video id="background-video" autoplay muted loop playsinline webkit-playsinline="./assets/background main.mp4">
-            <source src="./assets/background main.mp4" type="video/mp4">  
+            <source src="./assets/background main.mp4" type="video/mp4">
         </video>
     </div>
-    <div class="colunas">
-        <div class="col"><span class="texto-colunas">Iniciativa que seleciona jovens que ingressaram no ensino médio
-            adquirirem uma certificação técnica ao término de sua formação escolar.</span></div>
-        <div class="col"><span class="texto-colunas">Direcionado para o desenvolvimento front-end, back-end 
-            e full stack que se configura na junção dos 2 desenvolvimentos. 
-        </span></div>
-        <div class="col"><span class="texto-colunas">Possibilitando ao aluno depois de adquirir o conhecimento 
-            ter uma infinidade de áreas para atuar. Exemplo: Desenvolvimento de softwares , jogos eletrônicos , sites.
-        </span></div>
-        <div class="col"><span class="texto-colunas">Direcionamento para vagas de estágio mediante avaliação técnica e pré-seleção 
-            através das empresas mantenedoras do projeto.
-        </span></div>
-        <div class="col"><span class="texto-colunas">Curso totalmente gratuíto visando a formação de profissionais da área
-            de desenvolvimento possibilitando ingresso no mercado de trabalho.Interessados fazer o preenchimento do formulário.
-        </span></div>
-    </div>
+    <article class="colunas">
+        <div class="col"><span class="texto-colunas">Iniciativa que <br> seleciona jovens que ingressaram no ensino médio
+                adquirirem uma <br> certificação técnica ao  término de sua  formação  escolar.</span></div>
+        <div class="col"><span class="texto-colunas">Direcionado para desenvolvimento front-end, back-end
+                e full stack que se configura na junção das 2 tecnologias.
+            </span></div>
+        <div class="col"><span class="texto-colunas">Possibilitando o aluno depois de adquirir o conhecimento
+                ter uma infinidade de áreas para  atuar. Exemplo: Desenvolvimento de softwares, games e sites.
+            </span></div>
+        <div class="col"><span class="texto-colunas">Direcionamento a vagas de estágio mediante  avaliação  técnica e
+                pré-seleção
+                através das empresas mantenedoras do projeto.
+            </span></div>
+        <div class="col"><span class="texto-colunas">Curso gratuíto que forma profissionais
+             de desenvolvimento.  Interessados fazer o preenchimento do formulário.
+            </span></div>
+    </article>
     <footer class="footer-menu">DESENVOLVIDO POR EVERTON JAUER BARLETTE</footer>
 </body>
+<footer class="footer-menu">DESENVOLVIDO POR EVERTON JAUER BARLETTE</footer>
+
 </html>

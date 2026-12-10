@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta name="view-transition" content="same-origin" charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,33 +10,54 @@
 </head>
 <header>
     <nav class="menu-header">
+        <li class="nav-list">
+            <a href="./index.html">
+                <ul>Home</ul>
+            </a>
+            <a href="./Conteudo.html">
+                <ul>Conteúdo Do Curso </ul>
+            </a>
+            <a href="./Galeria.html">
+                <ul>Galeria</ul>
+            </a>
+            <a href="./Inscricoes.html">
+                <ul>Inscrições</ul>
+            </a>
+            <a href="./Contatos.html">
+                <ul>Contatos</ul>
+            </a>
+        </li>
+        <div class="mobile-menu-icon">
+            <button id="mybutton" onclick="menuShow()">
+                <i id="abre" class="fa-solid fa-bars"></i>
+                <i id="fecha" class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="mobile-menu">
             <li class="nav-list">
-                <a href="./index.html"><ul>Home</ul></a>
-               <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
-               <a href="./Galeria.html"><ul>Galeria</ul></a> 
-               <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
-               <a href="./Contatos.html"><ul>Contatos</ul></a>
+                <a href="./index.html">
+                    <ul>Home</ul>
+                </a>
+                <a href="./Conteudo.html">
+                    <ul>Conteúdo Do Curso </ul>
+                </a>
+                <a href="./Galeria.html">
+                    <ul>Galeria</ul>
+                </a>
+                <a href="./Inscricoes.html">
+                    <ul>Inscrições</ul>
+                </a>
+                <a href="./Contatos.html">
+                    <ul>Contatos</ul>
+                </a>
             </li>
-              <div class="mobile-menu-icon">
-                <button id="mybutton" onclick="menuShow()">
-                    <i id="abre" class="fa-solid fa-bars"></i>
-                    <i id="fecha" class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <div class="mobile-menu">
-                  <li class="nav-list">
-                        <a href="./index.html"><ul>Home</ul></a>
-                        <a href="./Conteudo.html"><ul>Conteúdo Do Curso </ul></a>
-                        <a href="./Galeria.html"><ul>Galeria</ul></a> 
-                        <a href="./Inscricoes.html"><ul>Inscrições</ul></a>
-                        <a href="./Contatos.html"><ul>Contatos</ul></a>
-                  </li> 
-            </div>
-        </nav> 
+        </div>
+    </nav>
 </header>
-                <script src="./conteudo.js"></script>
+<script src="./conteudo.js"></script>
+
 <body>
-    <div class="conteudos">
+    <article class="conteudos">
         <div class="container-cont">
             <div class="cols-cont">
                 <img class="img-cont" src="./assets/html-examples.jpeg" alt="HTML">
@@ -48,25 +70,28 @@
                         Mídia: Inserir links, imagens, áudio e vídeo.<br><br>
                         Dados: Criar listas e tabelas.<br><br>
                         Interação: Desenvolver formulários para coleta de dados.<br><br>
-                        Em suma, dominar o HTML é obrigatório para qualquer desenvolvedor que queira construir<br> 
+                        Em suma, dominar o HTML é obrigatório para qualquer desenvolvedor que queira construir<br>
                         páginas web bem estruturadas, acessíveis e otimizadas.
                     </span>
-                </div>  
+                </div>
             </div>
             <div class="cols-cont">
                 <img class="img-cont" src="./assets/codigo-css.jpeg" alt="CSS">
                 <div class="text-cols-cont">
                     <h3 class="titulo-cont">CSS</h3>
                     <span class="text-cols">
-                        O curso de CSS ensina como estilizar e formatar páginas web, focando em três pilares principais:<br><br>
-                        Fundamentos: Abrange a sintaxe básica, o uso de seletores (ID, classe), o Modelo de Caixa (margin, padding, border)
-                         e a estilização de cores e tipografia.
+                        O curso de CSS ensina como estilizar e formatar páginas web, focando em três pilares
+                        principais:<br><br>
+                        Fundamentos: Abrange a sintaxe básica, o uso de seletores (ID, classe), o Modelo de Caixa
+                        (margin, padding, border)
+                        e a estilização de cores e tipografia.
                         Layout Avançado: Foca na criação de layouts modernos e eficientes, com ênfase no sistema Flexbox
                         (para alinhamento unidimensional) e no CSS Grid (para layouts bidimensionais em grade).<br><br>
-                        Responsividade e Recursos Modernos: Ensina a adaptar o design para diferentes dispositivos usando
+                        Responsividade e Recursos Modernos: Ensina a adaptar o design para diferentes dispositivos
+                        usando
                         Media Queries, além de incluir tópicos como Transições e Animações, e o uso de Variáveis CSS.
                     </span>
-                </div>  
+                </div>
             </div>
             <div class="cols-cont">
                 <img class="img-cont" src="./assets/javascript.jpeg" alt="JAVASCRIPT">
@@ -75,18 +100,19 @@
                     <span class="text-cols">
                         O curso de JavaScript foca em ensinar a lógica de programação para criar interatividade
                         e dinamismo em páginas web. A grade curricular é dividida em:
-                        Fundamentos da Linguagem: Estudo da sintaxe, dos tipos de dados, das estruturas de 
+                        Fundamentos da Linguagem: Estudo da sintaxe, dos tipos de dados, das estruturas de
                         controle (if/else, for) e das Funções.<br><br>
                         Interação Web: Domínio do DOM (Document Object Model) para manipular o HTML e o CSS
                         da página, e como responder a Eventos do usuário (como cliques).<br><br>
                         Programação Moderna: Introdução a recursos recentes (ES6+) e à Programação Assíncrona
                         (Promises, Async/Await), que é crucial para fazer Requisições HTTP e buscar dados em APIs.
                     </span>
-                </div>  
+                </div>
             </div>
         </div>
-    </div>
-    
+    </article>
+
     <footer class="footer-menu">DESENVOLVIDO POR EVERTON JAUER BARLETTE</footer>
 </body>
+
 </html>

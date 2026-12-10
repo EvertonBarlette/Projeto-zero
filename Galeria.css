@@ -1,19 +1,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap');
 
-*{
+* {
     margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#background-video{
-  position:absolute;
-  z-index: -1; 
-  height:500px;
-  width: 100%;
-  object-fit: fill;
+body {
+    background-color: #000000;
+    height: 845px;
 }
 
-.menu-header{
+#background-video {
+    position: absolute;
+    z-index: -1;
+    height: 500px;
+    width: 100%;
+    object-fit: fill;
+}
+
+.menu-header {
     top: 0;
     position: fixed;
     width: 100%;
@@ -22,7 +29,7 @@
     background-color: black;
 }
 
-.nav-list{
+.nav-list {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -31,19 +38,23 @@
     font-family: "Sixtyfour Convergence", sans-serif;
 }
 
-a:hover{
+a:hover {
     color: white;
     cursor: pointer;
 }
 
-.titulo-principal{
-    font-family: 'Press Start 2p' ,sans-serif;
+a {
+    text-decoration: none;
+}
+
+.titulo-principal {
+    font-family: 'Press Start 2p', sans-serif;
     font-size: 100px;
     color: white;
 }
 
-.main{
-    display:flex;
+.main {
+    display: flex;
     text-align: center;
     justify-content: center;
     align-items: center;
@@ -52,33 +63,35 @@ a:hover{
     margin-top: 100px;
 }
 
-.footer-menu{
+.footer-menu {
     align-items: center;
     text-align: center;
     padding: 20px;
     font-family: "Sixtyfour Convergence", sans-serif;
     background-color: black;
     color: white;
-    width: 100%;
-    height: 100px;
+    width: 100vw;
+    height: 55px;
     position: fixed;
     bottom: 0;
 }
 
-.colunas{
+
+.colunas {
     display: grid;
     margin-top: 100px;
     padding: 5px;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     width: 100%;
-    height:726px;
+    height: 726px;
     justify-content: space-around;
     background-color: black;
-    font-family: 'Press Start 2p' ,sans-serif;
+    font-family: 'Press Start 2p', sans-serif;
     color: white;
+    place-items: center;
 }
 
-.col{
+.col {
     height: 336px;
     width: 458px;
     background-color: rgba(20, 20, 20, 0.719);
@@ -89,23 +102,23 @@ a:hover{
 }
 
 .col:hover {
-  transform: scale(1.02);
-  transition: transform 1s ease;
-  cursor: pointer;
+    transform: scale(1.02);
+    transition: transform 1s ease;
+    cursor: pointer;
 }
 
 .modal {
-    display: none; 
+    display: none;
     position: fixed;
-    z-index: 1; 
-    padding-top: 100px; 
+    z-index: 1;
+    padding-top: 100px;
     left: 0;
     top: 0;
     width: 100%;
-    height: 100%; 
-    overflow: auto; 
-    background-color: rgb(0,0,0); 
-    background-color: rgba(0,0,0, 0.9); 
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.9);
 }
 
 .conteudo-modal {
@@ -117,7 +130,7 @@ a:hover{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    max-height: 90vh; 
+    max-height: 90vh;
 }
 
 .fechar {
@@ -139,93 +152,176 @@ a:hover{
     cursor: pointer;
 }
 
-  .mobile-menu{
-        display: none;
+.mobile-menu {
+    display: none;
+}
+
+.mobile-menu-icon {
+    display: none;
+}
+
+@media screen and (max-width: 1870px) {
+    .colunas {
+        padding: 20px;
+        row-gap: 30px;
+        column-gap: 20px;
     }
 
-    .mobile-menu-icon{
-        display: none;
+    .col,
+    img {
+        width: 440px;
     }
+}
 
-@media screen and (max-width: 1440px){
-    body{
+@media screen and (max-width: 1840px) {
+
+    .col,
+    img {
+        width: 430px;
+    }
+}
+
+@media screen and (max-width: 1810px) {
+
+    .col,
+    img {
+        width: 400px;
+    }
+}
+
+@media screen and (max-width: 1690px) {
+
+    .col,
+    img {
+        width: 370px;
+    }
+}
+
+@media screen and (max-width: 1690px) {
+
+    .col,
+    img {
+        width: 340px;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    body {
         width: 100%;
     }
 
-    img{
-        width: 345px;
+    img {
+        width: 315px;
         height: 281px;
         border-radius: 5px;
     }
 
-    .col{
+    .col {
         height: 281px;
-        width: 346px;
+        width: 315px;
     }
 
-    .conteudo-modal{
-        width:36%;
+    .conteudo-modal {
+        width: 36%;
         max-width: 483px;
     }
 
-    .colunas{
+    .colunas {
         width: 100%;
         height: 650px;
     }
 
-    .menu-header{
+    .menu-header {
         width: 100%;
     }
 
-    .footer-menu{
+    .footer-menu {
         width: 100%
     }
 
 
 }
 
-@media screen and (max-width: 1280px){
-    img{
-        width:297px;
+@media screen and (max-width: 1390px) {
+
+    .col,
+    img {
+        width: 290px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    img {
+        width: 297px;
     }
 
-    .col{
+    .col {
         width: 297px;
     }
 }
 
-@media screen and (max-width: 1024px){
-    img{
-        width:217px;
+@media screen and (max-width: 1024px) {
+    img {
+        width: 217px;
         height: 225px;
     }
 
-    .col{
+    .col {
         width: 218px;
         height: 226px;
     }
 
-    .colunas{
+    .colunas {
         height: 578px;
     }
 
-    body{
+    body {
         height: 705px;
     }
 }
 
-@media screen and (max-width: 787px) { 
-    .menu-header{
-      width:100%;
-      height: 50px;
-      text-align: center;
+@media screen and (max-width: 1032px) {
+    .colunas {
+        grid-template-columns: repeat(2, 1fr);
+        height: 90%;
     }
 
-    .nav-list{
+    body {
+        height: 120%;
+    }
+
+    html {
+        height: 100%;
+    }
+
+    .col,
+    img {
+        width: 100%;
+        height: 100%;
+    }
+
+    header {
+        z-index: 1000;
+    }
+
+    .conteudo-modal {
+        height: 500px;
+        width: 500px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .menu-header {
+        width: 100%;
+        height: 50px;
+        text-align: center;
+    }
+
+    .nav-list {
         display: none;
     }
 
-    .mobile-menu-icon{
+    .mobile-menu-icon {
         display: block;
         width: 100%;
         text-align: center;
@@ -243,166 +339,149 @@ a:hover{
         cursor: pointer;
     }
 
-    .mobile-menu ul{
+    .mobile-menu ul {
         display: block;
         flex-direction: column;
         text-align: center;
         padding-bottom: 1rem;
     }
 
-    .mobile-menu nav-list{
+    .mobile-menu nav-list {
         display: block;
-        padding-top: 1.2rem ;
+        padding-top: 1.2rem;
     }
-    
-    .mobile-menu .login-button{
+
+    .mobile-menu .login-button {
         display: block;
         padding: 1rem 2rem;
     }
 
-    .mobile-menu .login-button button{
+    .mobile-menu .login-button button {
         width: 100%;
     }
-    
-    .open{
+
+    .open {
         background-color: black;
         display: block;
-        .nav-list{
-            display:block;
-            height: 210px;
-            padding-top: 144px;
+
+        .nav-list {
+            display: block;
+            height: 215px;
+            padding-top: 50px;
         }
     }
 
-    #fecha{
+    #fecha {
         display: none;
     }
 
-    .container-cont{
+    .conteudo-modal {
+        height: 400px;
+        width: 400px;
+    }
+
+
+    .container-cont {
         flex-direction: column;
         align-items: center;
         gap: 60px;
     }
 
-    .cols-cont{
-        width: 584px;
+    .colunas {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100vw;
     }
 
-    .colunas{
-        height: 1000px;
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .col{
-        width: 363px;
+    .col,
+    img {
+        width: 350px;
         height: 226px;
-        margin-left: 15px;
-    }
-    img {
-        width: 363px;
-    }
-    
-  body{
-    height: 103vh;
-    width: 98%;
-    background-color: black;
-  }
-
-}  
-
-  @media screen and (max-width: 768px) { 
-    img {
-        width: 328px;
     }
 
-    .col{
-        width: 328px;
-        margin-left: 30px;
+    body {
+        height: 110%;
+        width: 100%;
+        background-color: black;
     }
 
-    body{
-    height: 112vh;
-    }
 }
 
-@media screen and (max-width: 600px) {
-    .colunas{
-        grid-template-columns:none
+
+@media screen and (max-width: 440px) {
+    .colunas {
+        grid-template-columns: none;
     }
 
-    .col{
-        margin-bottom: 35px;
-        width: 481px;
-        margin-left: 19px;
-        height: 312px;
-    }
-    
-    img {
-        width: 481px;
-        height: 312px;
-    }
-
-    body{
-        height: 302vh;
-    }
-} 
-
-@media screen and (max-width: 414px) {
-   body{
-        height: 394vh;
-        width: 97%;
-    } 
-
-    .colunas{
-        width:100%;
-        margin-left:0px;
-    }
-
-    .col{
-        width:300px;
-    }
-    img{
+    .conteudo-modal {
+        height: 300px;
         width: 300px;
-        height: 311px;
     }
 
-    .conteudo-modal{
-        width:300px
+    body {
+        height: 230%;
     }
 
-    .footer-menu {
-        width: 90%;
+}
+
+@media screen and (max-width: 412px) {
+
+    .col,
+    img {
+        width: 350px;
+    }
+
+    body {
+        height: 220%;
     }
 }
 
-@media screen and (max-width: 412px){
-    body{
-        height: 306vh;
+@media screen and (max-width: 412px) and (max-height:924px) {
+
+    body {
+        height: 230%;
     }
 }
 
-@media screen and (width:375px) and (height:812px) {
-    body{
-        height:358vh;
+@media screen and (max-width:393px) {
+    body {
+        height: 250%;
     }
-} 
+}
 
-@media screen and (width:375px) and (height:667px) {
-    body{
-        height:436vh;
-    }
-}  
+@media screen and (max-width:375px) {
 
-@media screen and (max-width: 360px){
-    body{
-        height: 393vh;
+    .col,
+    img {
+        width: 320px;
     }
 
-    .col{
-        margin-left: 0px;
+    #abre {
+        font-size: 28px;
     }
-}    
+
+    #fecha {
+        font-size: 28px;
+    }
+
+    a {
+        font-size:13px ;
+    }
+
+    .footer-menu{
+        font-size: 13px;
+    }
+
+    body {
+        height:320%;
+    }
+}
+
+@media screen and (max-width:360px) {
+    body{
+        height:270%;
+    }
+}
 
 @view-transition {
-  navigation: auto;
+    navigation: auto;
 }
