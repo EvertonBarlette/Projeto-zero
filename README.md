@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
 <h3>Site desenvolvido com responsividade para Desktop :computer: e Mobile :iphone: conforme as imagens apresentadas abaixo:</h3>
 DESKTOP <br> <br>
-<img src="">
+<img src="https://raw.githubusercontent.com/EvertonBarlette/Projeto-zero/22eb92bc5618ab464afd189457719b282438a421/assets/Desktop.png">
 <div align="center"><span>MOBILE</span></div> <br> <br>
-<div align="center"><img  src=""/></div>  
+<div align="center"><img  src="https://raw.githubusercontent.com/EvertonBarlette/Projeto-zero/22eb92bc5618ab464afd189457719b282438a421/assets/Mobile.png"/></div>  
 Deploy :globe_with_meridians: <a href="https://evertonbarlette.github.io/Landing-page-GTA/">https://evertonbarlette.github.io/Landing-page-GTA/</a>
